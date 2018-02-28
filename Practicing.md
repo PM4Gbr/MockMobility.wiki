@@ -7,3 +7,8 @@ https://sapui5.hana.ondemand.com/#/api
 **SAP Courses**
 https://open.sap.com/
 
+**Maps and 3D Made Easy with SAPUI5**
+https://open.sap.com/courses/3dmv1
+
+
+
